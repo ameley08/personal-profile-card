@@ -1,0 +1,17 @@
+body{
+   background-color:aqua;
+   font-family: Arial;
+   margin:auto;
+   padding:30px;
+
+}
+.card{
+    width: 400px;
+    background-color: beige;
+    margin: auto;
+    padding: 25px;
+    border: 2px dotted black;
+    border-radius: 20px;
+    text-align: center;
+
+}
