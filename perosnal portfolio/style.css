@@ -1,0 +1,134 @@
+html{
+    font-size: 16px;
+}
+
+body{
+    font-family: Arial, sans-serif;
+
+    padding: 20px;
+}
+
+section{
+    border: 1px solid gray;
+
+    padding: 20px;
+
+    margin-bottom: 30px;
+}
+
+/* NAV */
+nav{
+    background-color: black;
+
+    padding: 20px;
+}
+
+a{
+    text-decoration: none;
+
+    margin-right: 20px;
+
+    color: white;
+}
+
+a:hover{
+
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero{
+    height: 50vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+}
+
+/* font sizes kept simple like your class */
+h1{
+    font-size: 5vw;
+}
+
+p{
+    font-size: 2rem;
+}
+
+button{
+    display: inline-block;
+
+    padding: 1em;
+}
+
+/* ABOUT */
+.about{
+
+    text-align: center;
+}
+
+.about img{
+
+    width: 50%;
+}
+
+.about h2{
+
+    font-size: 32px;
+}
+
+/* SKILLS */
+.skills li{
+
+    display: inline-block;
+
+    background: lightblue;
+
+    padding: 10px;
+
+    margin: 10px;
+}
+
+/* PROJECTS */
+.card{
+
+    display: inline-block;
+
+    width: 250px;
+
+    border: 2px solid black;
+
+    padding: 15px;
+
+    margin: 10px;
+}
+
+/* HIDDEN MESSAGE */
+.secret{
+
+    display: none;
+}
+
+/* TEXT DECORATION */
+.underline{
+
+    text-decoration: underline;
+}
+
+.overline{
+
+    text-decoration: overline;
+}
+
+.line-through{
+
+    text-decoration: line-through;
+}
+
+.none{
+
+    text-decoration: none;
+}
